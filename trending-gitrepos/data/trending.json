@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:23:30.103Z",
+  "generated_at": "2026-12-28T19:36:10.105Z",
   "methodology": "Computed from GitHub Search API per category (topic filters, stars:>300, pushed within 120 days, non-archived), ranked by average stars/month over the repo lifetime.",
   "star_floor": 300,
   "pushed_within_days": 120,
@@ -19,8 +19,8 @@
           "full_name": "floci-io/floci",
           "html_url": "https://github.com/floci-io/floci",
           "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
-          "stars": 32651,
-          "velocity_per_month": 3241,
+          "stars": 32748,
+          "velocity_per_month": 3178,
           "language": "Java",
           "topics": [
             "aws",
@@ -30,7 +30,7 @@
             "ec2",
             "ecs"
           ],
-          "pushed_at": "2026-12-21T18:01:25Z",
+          "pushed_at": "2026-12-28T19:05:49Z",
           "created_at": "2026-02-18T02:28:29Z"
         },
         {
@@ -38,8 +38,8 @@
           "full_name": "pranshuparmar/witr",
           "html_url": "https://github.com/pranshuparmar/witr",
           "description": "Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.",
-          "stars": 23716,
-          "velocity_per_month": 1972,
+          "stars": 23763,
+          "velocity_per_month": 1939,
           "language": "Go",
           "topics": [
             "cli",
@@ -49,7 +49,7 @@
             "freebsd",
             "go"
           ],
-          "pushed_at": "2026-12-19T13:05:47Z",
+          "pushed_at": "2026-12-28T14:34:02Z",
           "created_at": "2025-12-20T17:26:59Z"
         },
         {
@@ -57,8 +57,8 @@
           "full_name": "Tracer-Cloud/opensre",
           "html_url": "https://github.com/Tracer-Cloud/opensre",
           "description": "The open-source agent for CI/CD reliability.",
-          "stars": 18451,
-          "velocity_per_month": 1639,
+          "stars": 18458,
+          "velocity_per_month": 1606,
           "language": "Python",
           "topics": [
             "alerting",
@@ -68,35 +68,16 @@
             "devops",
             "gitlab-ci"
           ],
-          "pushed_at": "2026-12-21T01:09:50Z",
+          "pushed_at": "2026-12-28T01:15:12Z",
           "created_at": "2026-01-13T00:04:47Z"
         },
         {
           "rank": 4,
-          "full_name": "tryatlas/atlas",
-          "html_url": "https://github.com/tryatlas/atlas",
-          "description": "Source control for agents. Use multiple coding agents, track their changes and query them in one place",
-          "stars": 9055,
-          "velocity_per_month": 1247,
-          "language": "TypeScript",
-          "topics": [
-            "ai",
-            "ai-coding-assistant",
-            "claude-code",
-            "codex",
-            "coding-agents",
-            "git"
-          ],
-          "pushed_at": "2026-12-18T07:28:55Z",
-          "created_at": "2026-05-14T16:48:52Z"
-        },
-        {
-          "rank": 5,
           "full_name": "Dokploy/dokploy",
           "html_url": "https://github.com/Dokploy/dokploy",
           "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
-          "stars": 39155,
-          "velocity_per_month": 1221,
+          "stars": 39262,
+          "velocity_per_month": 1215,
           "language": "TypeScript",
           "topics": [
             "agents",
@@ -106,16 +87,35 @@
             "databases",
             "deployment"
           ],
-          "pushed_at": "2026-12-21T16:08:52Z",
+          "pushed_at": "2026-12-28T16:57:12Z",
           "created_at": "2024-04-19T07:49:30Z"
+        },
+        {
+          "rank": 5,
+          "full_name": "tryatlas/atlas",
+          "html_url": "https://github.com/tryatlas/atlas",
+          "description": "Source control for agents. Use multiple coding agents, track their changes and query them in one place",
+          "stars": 9036,
+          "velocity_per_month": 1206,
+          "language": "TypeScript",
+          "topics": [
+            "ai",
+            "ai-coding-assistant",
+            "claude-code",
+            "codex",
+            "coding-agents",
+            "git"
+          ],
+          "pushed_at": "2026-12-28T12:41:48Z",
+          "created_at": "2026-05-14T16:48:52Z"
         },
         {
           "rank": 6,
           "full_name": "nektos/act",
           "html_url": "https://github.com/nektos/act",
           "description": "Run your GitHub Actions locally 🚀",
-          "stars": 72982,
-          "velocity_per_month": 763,
+          "stars": 73047,
+          "velocity_per_month": 762,
           "language": "Go",
           "topics": [
             "ci",
@@ -131,7 +131,7 @@
           "full_name": "netdata/netdata",
           "html_url": "https://github.com/netdata/netdata",
           "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-          "stars": 81975,
+          "stars": 82076,
           "velocity_per_month": 506,
           "language": "Go",
           "topics": [
@@ -142,7 +142,7 @@
             "database",
             "devops"
           ],
-          "pushed_at": "2026-12-21T17:15:50Z",
+          "pushed_at": "2026-12-28T18:00:23Z",
           "created_at": "2013-06-17T18:39:10Z"
         },
         {
@@ -150,7 +150,7 @@
           "full_name": "go-gitea/gitea",
           "html_url": "https://github.com/go-gitea/gitea",
           "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
-          "stars": 59740,
+          "stars": 59896,
           "velocity_per_month": 491,
           "language": "Go",
           "topics": [
@@ -161,7 +161,7 @@
             "git",
             "git-gui"
           ],
-          "pushed_at": "2026-12-21T18:19:33Z",
+          "pushed_at": "2026-12-28T19:22:48Z",
           "created_at": "2016-11-01T02:13:26Z"
         },
         {
@@ -169,8 +169,8 @@
           "full_name": "aquasecurity/trivy",
           "html_url": "https://github.com/aquasecurity/trivy",
           "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-          "stars": 41261,
-          "velocity_per_month": 447,
+          "stars": 41458,
+          "velocity_per_month": 448,
           "language": "Go",
           "topics": [
             "containers",
@@ -180,7 +180,7 @@
             "golang",
             "hacktoberfest"
           ],
-          "pushed_at": "2026-12-21T14:19:30Z",
+          "pushed_at": "2026-12-28T13:29:54Z",
           "created_at": "2019-04-11T01:01:07Z"
         },
         {
@@ -188,8 +188,8 @@
           "full_name": "milanm/DevOps-Roadmap",
           "html_url": "https://github.com/milanm/DevOps-Roadmap",
           "description": "DevOps Roadmap for 2026. with learning resources",
-          "stars": 21132,
-          "velocity_per_month": 423,
+          "stars": 21160,
+          "velocity_per_month": 422,
           "language": "",
           "topics": [
             "aws",
@@ -199,7 +199,7 @@
             "continuous-integration",
             "developer-roadmap"
           ],
-          "pushed_at": "2026-12-18T11:46:00Z",
+          "pushed_at": "2026-12-28T10:45:19Z",
           "created_at": "2022-10-23T09:19:46Z"
         }
       ]
@@ -215,11 +215,30 @@
       "repos": [
         {
           "rank": 1,
+          "full_name": "coolworks2008/tibco-statistica",
+          "html_url": "https://github.com/coolworks2008/tibco-statistica",
+          "description": "Tibco Statistica is Tibco's statistics and data analytics suite, used for predictive modeling and process control with interactive dashboards, deployed as a Windows desktop application.",
+          "stars": 663,
+          "velocity_per_month": 663,
+          "language": "Rust",
+          "topics": [
+            "beginner-tibco-statistica",
+            "flogo-samples",
+            "platform-engineering",
+            "portable",
+            "tibco-labs",
+            "tibco-statistica"
+          ],
+          "pushed_at": "2026-12-28T12:09:30Z",
+          "created_at": "2026-12-13T04:56:09Z"
+        },
+        {
+          "rank": 2,
           "full_name": "backstage/backstage",
           "html_url": "https://github.com/backstage/backstage",
           "description": "Backstage is an open framework for building developer portals",
-          "stars": 35100,
-          "velocity_per_month": 424,
+          "stars": 35130,
+          "velocity_per_month": 423,
           "language": "TypeScript",
           "topics": [
             "backstage",
@@ -229,15 +248,15 @@
             "dx",
             "hacktoberfest"
           ],
-          "pushed_at": "2026-12-21T17:53:03Z",
+          "pushed_at": "2026-12-28T19:33:09Z",
           "created_at": "2020-01-24T22:39:49Z"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "full_name": "loft-sh/vcluster",
           "html_url": "https://github.com/loft-sh/vcluster",
           "description": "vCluster creates tenant clusters: fully isolated environments delivered as managed Kubernetes, or as the foundation for Slurm, Ray, Run:ai and inference clusters. Each gets its own API server, CRDs and RBAC, and runs on an existing cluster or standalone on bare metal. CNCF Certified Kubernetes.",
-          "stars": 11462,
+          "stars": 11483,
           "velocity_per_month": 167,
           "language": "Go",
           "topics": [
@@ -248,16 +267,16 @@
             "kubectl",
             "kubernetes"
           ],
-          "pushed_at": "2026-12-18T12:19:33Z",
+          "pushed_at": "2026-12-23T09:40:50Z",
           "created_at": "2021-04-08T14:47:46Z"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "full_name": "meshery/meshery",
           "html_url": "https://github.com/meshery/meshery",
           "description": "Meshery, the cloud native manager",
-          "stars": 12611,
-          "velocity_per_month": 130,
+          "stars": 12737,
+          "velocity_per_month": 131,
           "language": "Go",
           "topics": [
             "cloud-native",
@@ -267,15 +286,15 @@
             "golang",
             "gsoc"
           ],
-          "pushed_at": "2026-12-21T17:46:52Z",
+          "pushed_at": "2026-12-28T19:33:58Z",
           "created_at": "2018-11-14T13:41:00Z"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "full_name": "Unleash/unleash",
           "html_url": "https://github.com/Unleash/unleash",
           "description": "Open-source feature management platform",
-          "stars": 14403,
+          "stars": 14416,
           "velocity_per_month": 98,
           "language": "TypeScript",
           "topics": [
@@ -286,15 +305,15 @@
             "devops",
             "devtool"
           ],
-          "pushed_at": "2026-12-21T16:18:16Z",
+          "pushed_at": "2026-12-28T12:31:58Z",
           "created_at": "2014-09-29T12:50:46Z"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "full_name": "openriti-platform/openriti",
           "html_url": "https://github.com/openriti-platform/openriti",
           "description": "OpenRiti (formerly OpenChoreo) is an internal developer platform for Kubernetes",
-          "stars": 2070,
+          "stars": 2084,
           "velocity_per_month": 95,
           "language": "Go",
           "topics": [
@@ -305,16 +324,35 @@
             "devops",
             "gitops"
           ],
-          "pushed_at": "2026-12-21T17:11:39Z",
+          "pushed_at": "2026-12-28T04:04:51Z",
           "created_at": "2025-02-28T14:34:35Z"
         },
         {
-          "rank": 6,
+          "rank": 7,
+          "full_name": "bex-co/bex",
+          "html_url": "https://github.com/bex-co/bex",
+          "description": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
+          "stars": 2805,
+          "velocity_per_month": 88,
+          "language": "Go",
+          "topics": [
+            "ai-agents",
+            "deploy",
+            "deploy-from-git",
+            "gitops",
+            "golang",
+            "heroku-alternative"
+          ],
+          "pushed_at": "2026-12-28T19:31:34Z",
+          "created_at": "2024-04-30T01:49:56Z"
+        },
+        {
+          "rank": 8,
           "full_name": "kubero-dev/kubero",
           "html_url": "https://github.com/kubero-dev/kubero",
           "description": "A free and self-hosted PaaS alternative to Heroku / Netlify / Coolify / Vercel / Dokku / Portainer running on Kubernetes",
-          "stars": 4503,
-          "velocity_per_month": 82,
+          "stars": 4507,
+          "velocity_per_month": 81,
           "language": "TypeScript",
           "topics": [
             "ci-cd",
@@ -328,11 +366,11 @@
           "created_at": "2022-05-17T14:42:13Z"
         },
         {
-          "rank": 7,
+          "rank": 9,
           "full_name": "nudgebee/nudgebee",
           "html_url": "https://github.com/nudgebee/nudgebee",
           "description": "Open-source agentic ops platform for cloud, SRE, DevOps, support and FinOps teams. AI agents investigate incidents, cut cloud and Kubernetes waste and run approval-gated runbooks across Kubernetes, AWS, Azure, GCP and your databases. Self-hosted, bring your own models.",
-          "stars": 523,
+          "stars": 539,
           "velocity_per_month": 70,
           "language": "Go",
           "topics": [
@@ -343,34 +381,15 @@
             "aws",
             "azure"
           ],
-          "pushed_at": "2026-12-21T09:54:48Z",
+          "pushed_at": "2026-12-28T12:10:17Z",
           "created_at": "2026-05-07T17:58:43Z"
         },
         {
-          "rank": 8,
-          "full_name": "bex-co/bex",
-          "html_url": "https://github.com/bex-co/bex",
-          "description": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
-          "stars": 1959,
-          "velocity_per_month": 62,
-          "language": "Go",
-          "topics": [
-            "ai-agents",
-            "deploy",
-            "deploy-from-git",
-            "gitops",
-            "golang",
-            "heroku-alternative"
-          ],
-          "pushed_at": "2026-12-21T18:09:54Z",
-          "created_at": "2024-04-30T01:49:56Z"
-        },
-        {
-          "rank": 9,
+          "rank": 10,
           "full_name": "goodrain/rainbond",
           "html_url": "https://github.com/goodrain/rainbond",
           "description": "Rainbond is an open-source container platform that requires no Kubernetes expertise. Its core capabilities are 100% open source.  It abstracts away infrastructure complexity and provides a unified way to deploy and manage business applications, AI-generated projects, open-source AI software, and large language model services. AI helps teams deploy",
-          "stars": 6323,
+          "stars": 6329,
           "velocity_per_month": 58,
           "language": "Go",
           "topics": [
@@ -381,27 +400,8 @@
             "devops",
             "kubernetes"
           ],
-          "pushed_at": "2026-12-15T08:58:08Z",
+          "pushed_at": "2026-12-28T15:22:11Z",
           "created_at": "2017-11-05T09:33:39Z"
-        },
-        {
-          "rank": 10,
-          "full_name": "platform-engineering-labs/formae",
-          "html_url": "https://github.com/platform-engineering-labs/formae",
-          "description": "Open-source Infrastructure As Code that starts from what already runs. formae discovers your estate, versions drift and hands back current code. A Terraform and Pulumi alternative built on Pkl, with an MCP server for AI agents.",
-          "stars": 784,
-          "velocity_per_month": 56,
-          "language": "Go",
-          "topics": [
-            "aws",
-            "azure",
-            "devops",
-            "drift-detection",
-            "gcp",
-            "gitops"
-          ],
-          "pushed_at": "2026-12-13T11:35:10Z",
-          "created_at": "2025-10-22T00:00:55Z"
         }
       ]
     },
@@ -419,8 +419,8 @@
           "full_name": "NirDiamant/agents-towards-production",
           "html_url": "https://github.com/NirDiamant/agents-towards-production",
           "description": "End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment.",
-          "stars": 22142,
-          "velocity_per_month": 1219,
+          "stars": 22198,
+          "velocity_per_month": 1206,
           "language": "Jupyter Notebook",
           "topics": [
             "agent",
@@ -438,7 +438,7 @@
           "full_name": "microsoft/agent-lightning",
           "html_url": "https://github.com/microsoft/agent-lightning",
           "description": "The absolute trainer to light up AI agents.",
-          "stars": 19128,
+          "stars": 19367,
           "velocity_per_month": 1056,
           "language": "Python",
           "topics": [
@@ -456,8 +456,8 @@
           "full_name": "tonyzedginidze/awesome-opensource-ai",
           "html_url": "https://github.com/tonyzedginidze/awesome-opensource-ai",
           "description": "Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.",
-          "stars": 5134,
-          "velocity_per_month": 574,
+          "stars": 5168,
+          "velocity_per_month": 564,
           "language": "Python",
           "topics": [
             "agents",
@@ -467,7 +467,7 @@
             "awesome-list",
             "generative-ai"
           ],
-          "pushed_at": "2026-12-21T07:33:25Z",
+          "pushed_at": "2026-12-28T15:48:10Z",
           "created_at": "2026-03-24T15:58:22Z"
         },
         {
@@ -475,7 +475,7 @@
           "full_name": "qdrant/qdrant",
           "html_url": "https://github.com/qdrant/qdrant",
           "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
-          "stars": 36126,
+          "stars": 36211,
           "velocity_per_month": 459,
           "language": "Rust",
           "topics": [
@@ -486,7 +486,7 @@
             "hybrid-search",
             "image-search"
           ],
-          "pushed_at": "2026-12-21T18:03:29Z",
+          "pushed_at": "2026-12-28T18:05:30Z",
           "created_at": "2020-05-30T21:37:01Z"
         },
         {
@@ -494,7 +494,7 @@
           "full_name": "apache/airflow",
           "html_url": "https://github.com/apache/airflow",
           "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
-          "stars": 48007,
+          "stars": 48109,
           "velocity_per_month": 342,
           "language": "Python",
           "topics": [
@@ -505,7 +505,7 @@
             "dag",
             "data-engineering"
           ],
-          "pushed_at": "2026-12-21T17:41:58Z",
+          "pushed_at": "2026-12-28T18:22:36Z",
           "created_at": "2015-04-13T18:04:58Z"
         },
         {
@@ -513,8 +513,8 @@
           "full_name": "HumanSignal/label-studio",
           "html_url": "https://github.com/HumanSignal/label-studio",
           "description": "Label Studio is a multi-type data labeling and annotation tool with standardized output format",
-          "stars": 28908,
-          "velocity_per_month": 321,
+          "stars": 28943,
+          "velocity_per_month": 320,
           "language": "TypeScript",
           "topics": [
             "annotation",
@@ -524,16 +524,35 @@
             "computer-vision",
             "data-labeling"
           ],
-          "pushed_at": "2026-12-21T17:48:01Z",
+          "pushed_at": "2026-12-28T17:59:19Z",
           "created_at": "2019-06-19T02:00:44Z"
         },
         {
           "rank": 7,
+          "full_name": "mlflow/mlflow",
+          "html_url": "https://github.com/mlflow/mlflow",
+          "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+          "stars": 30737,
+          "velocity_per_month": 299,
+          "language": "Python",
+          "topics": [
+            "agentops",
+            "agents",
+            "ai",
+            "ai-governance",
+            "apache-spark",
+            "evaluation"
+          ],
+          "pushed_at": "2026-12-28T16:27:35Z",
+          "created_at": "2018-06-05T16:05:58Z"
+        },
+        {
+          "rank": 8,
           "full_name": "bentoml/OpenLLM",
           "html_url": "https://github.com/bentoml/OpenLLM",
           "description": "Run any open-source LLMs, such as DeepSeek and Llama, as OpenAI compatible API endpoint in the cloud.",
-          "stars": 12637,
-          "velocity_per_month": 286,
+          "stars": 12638,
+          "velocity_per_month": 285,
           "language": "Python",
           "topics": [
             "bentoml",
@@ -547,30 +566,11 @@
           "created_at": "2023-04-19T00:27:52Z"
         },
         {
-          "rank": 8,
-          "full_name": "mlflow/mlflow",
-          "html_url": "https://github.com/mlflow/mlflow",
-          "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-          "stars": 29320,
-          "velocity_per_month": 286,
-          "language": "Python",
-          "topics": [
-            "agentops",
-            "agents",
-            "ai",
-            "ai-governance",
-            "apache-spark",
-            "evaluation"
-          ],
-          "pushed_at": "2026-12-21T18:16:34Z",
-          "created_at": "2018-06-05T16:05:58Z"
-        },
-        {
           "rank": 9,
           "full_name": "stas00/ml-engineering",
           "html_url": "https://github.com/stas00/ml-engineering",
           "description": "Machine Learning Engineering Open Book",
-          "stars": 19901,
+          "stars": 19909,
           "velocity_per_month": 263,
           "language": "Python",
           "topics": [
@@ -581,7 +581,7 @@
             "large-language-models",
             "llm"
           ],
-          "pushed_at": "2026-12-21T16:50:27Z",
+          "pushed_at": "2026-12-28T19:02:42Z",
           "created_at": "2020-09-02T19:23:01Z"
         },
         {
@@ -589,8 +589,8 @@
           "full_name": "DataTalksClub/mlops-zoomcamp",
           "html_url": "https://github.com/DataTalksClub/mlops-zoomcamp",
           "description": "Free MLOps course from DataTalks.Club. Register here 👇🏼 to get notified about the next cohort",
-          "stars": 15684,
-          "velocity_per_month": 253,
+          "stars": 15694,
+          "velocity_per_month": 252,
           "language": "Jupyter Notebook",
           "topics": [
             "machine-learning",
@@ -599,7 +599,7 @@
             "model-monitoring",
             "workflow-orchestration"
           ],
-          "pushed_at": "2026-12-09T23:44:56Z",
+          "pushed_at": "2026-12-27T12:38:52Z",
           "created_at": "2021-10-21T09:35:28Z"
         }
       ]
@@ -618,8 +618,8 @@
           "full_name": "pranshuparmar/witr",
           "html_url": "https://github.com/pranshuparmar/witr",
           "description": "Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.",
-          "stars": 23716,
-          "velocity_per_month": 1972,
+          "stars": 23763,
+          "velocity_per_month": 1939,
           "language": "Go",
           "topics": [
             "cli",
@@ -629,7 +629,7 @@
             "freebsd",
             "go"
           ],
-          "pushed_at": "2026-12-19T13:05:47Z",
+          "pushed_at": "2026-12-28T14:34:02Z",
           "created_at": "2025-12-20T17:26:59Z"
         },
         {
@@ -637,8 +637,8 @@
           "full_name": "Tracer-Cloud/opensre",
           "html_url": "https://github.com/Tracer-Cloud/opensre",
           "description": "The open-source agent for CI/CD reliability.",
-          "stars": 18451,
-          "velocity_per_month": 1639,
+          "stars": 18458,
+          "velocity_per_month": 1606,
           "language": "Python",
           "topics": [
             "alerting",
@@ -648,7 +648,7 @@
             "devops",
             "gitlab-ci"
           ],
-          "pushed_at": "2026-12-21T01:09:50Z",
+          "pushed_at": "2026-12-28T01:15:12Z",
           "created_at": "2026-01-13T00:04:47Z"
         },
         {
@@ -656,8 +656,8 @@
           "full_name": "getagentseal/codeburn",
           "html_url": "https://github.com/getagentseal/codeburn",
           "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
-          "stars": 12159,
-          "velocity_per_month": 1470,
+          "stars": 12210,
+          "velocity_per_month": 1436,
           "language": "TypeScript",
           "topics": [
             "ai-coding",
@@ -667,7 +667,7 @@
             "cost-tracking",
             "cursor-ide"
           ],
-          "pushed_at": "2026-12-19T19:21:16Z",
+          "pushed_at": "2026-12-28T14:56:29Z",
           "created_at": "2026-04-13T22:11:53Z"
         },
         {
@@ -675,8 +675,8 @@
           "full_name": "simstudioai/sim",
           "html_url": "https://github.com/simstudioai/sim",
           "description": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
-          "stars": 30339,
-          "velocity_per_month": 1292,
+          "stars": 30387,
+          "velocity_per_month": 1281,
           "language": "TypeScript",
           "topics": [
             "agent-workflow",
@@ -686,35 +686,16 @@
             "aiagents",
             "anthropic"
           ],
-          "pushed_at": "2026-12-21T18:22:17Z",
+          "pushed_at": "2026-12-28T16:11:41Z",
           "created_at": "2025-01-05T22:47:49Z"
         },
         {
           "rank": 5,
-          "full_name": "FailproofAI/failproofai",
-          "html_url": "https://github.com/FailproofAI/failproofai",
-          "description": "Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.",
-          "stars": 10571,
-          "velocity_per_month": 1239,
-          "language": "TypeScript",
-          "topics": [
-            "agent-failure",
-            "agent-harness",
-            "agent-observability",
-            "agent-reliability",
-            "agent-tracing",
-            "ai-agent"
-          ],
-          "pushed_at": "2026-12-21T14:37:58Z",
-          "created_at": "2026-04-06T01:56:39Z"
-        },
-        {
-          "rank": 6,
           "full_name": "NirDiamant/agents-towards-production",
           "html_url": "https://github.com/NirDiamant/agents-towards-production",
           "description": "End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment.",
-          "stars": 22142,
-          "velocity_per_month": 1219,
+          "stars": 22198,
+          "velocity_per_month": 1206,
           "language": "Jupyter Notebook",
           "topics": [
             "agent",
@@ -728,12 +709,31 @@
           "created_at": "2025-06-16T17:33:44Z"
         },
         {
+          "rank": 6,
+          "full_name": "FailproofAI/failproofai",
+          "html_url": "https://github.com/FailproofAI/failproofai",
+          "description": "Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.",
+          "stars": 10566,
+          "velocity_per_month": 1206,
+          "language": "TypeScript",
+          "topics": [
+            "agent-failure",
+            "agent-harness",
+            "agent-observability",
+            "agent-reliability",
+            "agent-tracing",
+            "ai-agent"
+          ],
+          "pushed_at": "2026-12-28T12:55:48Z",
+          "created_at": "2026-04-06T01:56:39Z"
+        },
+        {
           "rank": 7,
           "full_name": "langfuse/langfuse",
           "html_url": "https://github.com/langfuse/langfuse",
           "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
-          "stars": 38885,
-          "velocity_per_month": 901,
+          "stars": 39146,
+          "velocity_per_month": 903,
           "language": "TypeScript",
           "topics": [
             "ai-gateway",
@@ -743,16 +743,35 @@
             "langchain",
             "large-language-models"
           ],
-          "pushed_at": "2026-12-21T18:17:08Z",
+          "pushed_at": "2026-12-28T19:31:12Z",
           "created_at": "2023-05-18T17:47:09Z"
         },
         {
           "rank": 8,
+          "full_name": "future-agi/future-agi",
+          "html_url": "https://github.com/future-agi/future-agi",
+          "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+          "stars": 7365,
+          "velocity_per_month": 900,
+          "language": "Python",
+          "topics": [
+            "agent-evaluation",
+            "ai-agents",
+            "ai-evals",
+            "ai-gateway",
+            "ai-observability",
+            "evals"
+          ],
+          "pushed_at": "2026-12-28T19:33:13Z",
+          "created_at": "2026-04-23T14:11:31Z"
+        },
+        {
+          "rank": 9,
           "full_name": "open-multi-agent/open-multi-agent",
           "html_url": "https://github.com/open-multi-agent/open-multi-agent",
           "description": "Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it.",
-          "stars": 7166,
-          "velocity_per_month": 823,
+          "stars": 7206,
+          "velocity_per_month": 806,
           "language": "TypeScript",
           "topics": [
             "agent-framework",
@@ -762,16 +781,16 @@
             "ai-governance",
             "anthropic"
           ],
-          "pushed_at": "2026-12-20T18:29:12Z",
+          "pushed_at": "2026-12-24T09:19:52Z",
           "created_at": "2026-03-31T19:07:34Z"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "full_name": "VoltAgent/voltagent",
           "html_url": "https://github.com/VoltAgent/voltagent",
           "description": "AI Agent Engineering Platform built on an Open Source TypeScript AI Agent Framework",
-          "stars": 11199,
-          "velocity_per_month": 555,
+          "stars": 11251,
+          "velocity_per_month": 551,
           "language": "TypeScript",
           "topics": [
             "agents",
@@ -783,25 +802,6 @@
           ],
           "pushed_at": "2026-12-21T14:43:28Z",
           "created_at": "2025-04-16T15:41:18Z"
-        },
-        {
-          "rank": 10,
-          "full_name": "netdata/netdata",
-          "html_url": "https://github.com/netdata/netdata",
-          "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-          "stars": 81975,
-          "velocity_per_month": 506,
-          "language": "Go",
-          "topics": [
-            "ai",
-            "anomaly-detection",
-            "dashboard",
-            "data-visualization",
-            "database",
-            "devops"
-          ],
-          "pushed_at": "2026-12-21T17:15:50Z",
-          "created_at": "2013-06-17T18:39:10Z"
         }
       ]
     },
@@ -820,8 +820,8 @@
           "full_name": "jesdga95/basalt",
           "html_url": "https://github.com/jesdga95/basalt",
           "description": "Local inference engine optimized for NVIDIA Blackwell",
-          "stars": 9113,
-          "velocity_per_month": 3658,
+          "stars": 10712,
+          "velocity_per_month": 3934,
           "language": "C++",
           "topics": [
             "blackwell",
@@ -831,7 +831,7 @@
             "moe",
             "nvidia"
           ],
-          "pushed_at": "2026-12-21T18:09:55Z",
+          "pushed_at": "2026-12-28T19:10:43Z",
           "created_at": "2026-10-06T22:17:02Z"
         },
         {
@@ -839,8 +839,8 @@
           "full_name": "Covex-Code/covex-neuron",
           "html_url": "https://github.com/Covex-Code/covex-neuron",
           "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-          "stars": 3454,
-          "velocity_per_month": 3454,
+          "stars": 3430,
+          "velocity_per_month": 3430,
           "language": "Python",
           "topics": [
             "aws-trainium",
@@ -850,7 +850,7 @@
             "nki",
             "pytorch"
           ],
-          "pushed_at": "2026-12-21T09:18:40Z",
+          "pushed_at": "2026-12-28T12:28:30Z",
           "created_at": "2026-12-05T14:06:06Z"
         },
         {
@@ -858,8 +858,8 @@
           "full_name": "FareedKhan-dev/kimi-k3-in-c",
           "html_url": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
           "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
-          "stars": 13430,
-          "velocity_per_month": 2871,
+          "stars": 13769,
+          "velocity_per_month": 2805,
           "language": "C",
           "topics": [
             "avx2",
@@ -877,8 +877,8 @@
           "full_name": "bojieli/ai-infra-book",
           "html_url": "https://github.com/bojieli/ai-infra-book",
           "description": "《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含全书正文、PDF、配套计算工具与实验",
-          "stars": 8964,
-          "velocity_per_month": 2253,
+          "stars": 9116,
+          "velocity_per_month": 2165,
           "language": "Python",
           "topics": [
             "accelerator",
@@ -896,8 +896,8 @@
           "full_name": "rocketride-org/rocketride-server",
           "html_url": "https://github.com/rocketride-org/rocketride-server",
           "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
-          "stars": 19821,
-          "velocity_per_month": 1927,
+          "stars": 19775,
+          "velocity_per_month": 1880,
           "language": "Python",
           "topics": [
             "agent-framework",
@@ -907,16 +907,16 @@
             "ai-agents",
             "ai-observability"
           ],
-          "pushed_at": "2026-12-21T18:19:47Z",
+          "pushed_at": "2026-12-28T19:30:48Z",
           "created_at": "2026-02-11T17:02:53Z"
         },
         {
           "rank": 6,
           "full_name": "mw00/project-maya",
           "html_url": "https://github.com/mw00/project-maya",
-          "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
-          "stars": 4350,
-          "velocity_per_month": 1747,
+          "description": "Run 26B-748B open MoE models locally across VRAM, RAM & NVMe on NVIDIA, AMD & Intel Arc (from 8 GB VRAM). Browser dashboard, OpenAI/Anthropic APIs, Linux & Windows.",
+          "stars": 4565,
+          "velocity_per_month": 1677,
           "language": "C++",
           "topics": [
             "anthropic-api",
@@ -926,7 +926,7 @@
             "glm",
             "hy4-flash"
           ],
-          "pushed_at": "2026-12-21T03:23:09Z",
+          "pushed_at": "2026-12-28T09:20:47Z",
           "created_at": "2026-10-06T22:55:13Z"
         },
         {
@@ -934,8 +934,8 @@
           "full_name": "BerriAI/litellm",
           "html_url": "https://github.com/BerriAI/litellm",
           "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-          "stars": 65454,
-          "velocity_per_month": 1602,
+          "stars": 66300,
+          "velocity_per_month": 1613,
           "language": "Python",
           "topics": [
             "ai-gateway",
@@ -945,7 +945,7 @@
             "gateway",
             "langchain"
           ],
-          "pushed_at": "2026-12-21T18:20:45Z",
+          "pushed_at": "2026-12-28T19:33:08Z",
           "created_at": "2023-07-27T00:09:52Z"
         },
         {
@@ -953,8 +953,8 @@
           "full_name": "incoai/splash",
           "html_url": "https://github.com/incoai/splash",
           "description": "A local inference engine for Apple silicon, built around the model.",
-          "stars": 4666,
-          "velocity_per_month": 1512,
+          "stars": 5208,
+          "velocity_per_month": 1570,
           "language": "C++",
           "topics": [
             "apple-silicon",
@@ -964,7 +964,7 @@
             "metal",
             "speculative-decoding"
           ],
-          "pushed_at": "2026-12-21T09:04:59Z",
+          "pushed_at": "2026-12-28T10:57:12Z",
           "created_at": "2026-09-18T20:01:48Z"
         },
         {
@@ -972,8 +972,8 @@
           "full_name": "drumih/turbo-fieldfare",
           "html_url": "https://github.com/drumih/turbo-fieldfare",
           "description": "Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook",
-          "stars": 7511,
-          "velocity_per_month": 1455,
+          "stars": 7510,
+          "velocity_per_month": 1393,
           "language": "Swift",
           "topics": [
             "apple-silicon",
@@ -983,7 +983,7 @@
             "gpgpu",
             "llm"
           ],
-          "pushed_at": "2026-11-24T08:47:59Z",
+          "pushed_at": "2026-12-27T19:53:56Z",
           "created_at": "2026-07-17T15:57:54Z"
         },
         {
@@ -991,8 +991,8 @@
           "full_name": "MakazhanAlpamys/Soup",
           "html_url": "https://github.com/MakazhanAlpamys/Soup",
           "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
-          "stars": 11322,
-          "velocity_per_month": 1133,
+          "stars": 11417,
+          "velocity_per_month": 1116,
           "language": "Python",
           "topics": [
             "cli",
@@ -1002,7 +1002,7 @@
             "gguf",
             "huggingface"
           ],
-          "pushed_at": "2026-12-05T19:00:18Z",
+          "pushed_at": "2026-12-25T21:00:38Z",
           "created_at": "2026-02-20T11:05:01Z"
         }
       ]
@@ -1021,8 +1021,8 @@
           "full_name": "debpalash/VoiceStudio",
           "html_url": "https://github.com/debpalash/VoiceStudio",
           "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-          "stars": 132830,
-          "velocity_per_month": 15803,
+          "stars": 137103,
+          "velocity_per_month": 15874,
           "language": "Python",
           "topics": [
             "ai",
@@ -1032,7 +1032,7 @@
             "elevenlabs-alternative",
             "huggingface"
           ],
-          "pushed_at": "2026-12-21T15:51:50Z",
+          "pushed_at": "2026-12-28T18:53:06Z",
           "created_at": "2026-04-09T21:40:26Z"
         },
         {
@@ -1040,8 +1040,8 @@
           "full_name": "nvdriver/nvdriver",
           "html_url": "https://github.com/nvdriver/nvdriver",
           "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-          "stars": 9851,
-          "velocity_per_month": 9851,
+          "stars": 10654,
+          "velocity_per_month": 10477,
           "language": "Rust",
           "topics": [
             "cuda",
@@ -1051,7 +1051,7 @@
             "nvidia",
             "open-source-driver"
           ],
-          "pushed_at": "2026-12-21T16:33:49Z",
+          "pushed_at": "2026-12-28T19:35:11Z",
           "created_at": "2026-11-27T20:42:34Z"
         },
         {
@@ -1059,8 +1059,8 @@
           "full_name": "alesha-pro/llm.asm",
           "html_url": "https://github.com/alesha-pro/llm.asm",
           "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-          "stars": 9321,
-          "velocity_per_month": 9321,
+          "stars": 9799,
+          "velocity_per_month": 8903,
           "language": "Assembly",
           "topics": [
             "assembly",
@@ -1070,7 +1070,7 @@
             "llm",
             "machine-learning"
           ],
-          "pushed_at": "2026-12-21T15:37:16Z",
+          "pushed_at": "2026-12-28T15:50:34Z",
           "created_at": "2026-11-25T07:28:51Z"
         },
         {
@@ -1078,8 +1078,8 @@
           "full_name": "jamiepine/voicebox",
           "html_url": "https://github.com/jamiepine/voicebox",
           "description": "The open-source AI voice studio. Clone, dictate, create.",
-          "stars": 63385,
-          "velocity_per_month": 5842,
+          "stars": 63965,
+          "velocity_per_month": 5773,
           "language": "Python",
           "topics": [
             "ai",
@@ -1097,8 +1097,8 @@
           "full_name": "jesdga95/basalt",
           "html_url": "https://github.com/jesdga95/basalt",
           "description": "Local inference engine optimized for NVIDIA Blackwell",
-          "stars": 9113,
-          "velocity_per_month": 3658,
+          "stars": 10712,
+          "velocity_per_month": 3934,
           "language": "C++",
           "topics": [
             "blackwell",
@@ -1108,7 +1108,7 @@
             "moe",
             "nvidia"
           ],
-          "pushed_at": "2026-12-21T18:09:55Z",
+          "pushed_at": "2026-12-28T19:10:43Z",
           "created_at": "2026-10-06T22:17:02Z"
         },
         {
@@ -1116,8 +1116,8 @@
           "full_name": "shinyobjectz/raea",
           "html_url": "https://github.com/shinyobjectz/raea",
           "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-          "stars": 6489,
-          "velocity_per_month": 3086,
+          "stars": 6898,
+          "velocity_per_month": 2955,
           "language": "TypeScript",
           "topics": [
             "3d",
@@ -1127,7 +1127,7 @@
             "bevy",
             "claude-code"
           ],
-          "pushed_at": "2026-12-21T17:16:30Z",
+          "pushed_at": "2026-12-28T19:27:52Z",
           "created_at": "2026-10-18T18:08:48Z"
         },
         {
@@ -1135,8 +1135,8 @@
           "full_name": "bojieli/ai-infra-book",
           "html_url": "https://github.com/bojieli/ai-infra-book",
           "description": "《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含全书正文、PDF、配套计算工具与实验",
-          "stars": 8964,
-          "velocity_per_month": 2253,
+          "stars": 9116,
+          "velocity_per_month": 2165,
           "language": "Python",
           "topics": [
             "accelerator",
@@ -1154,7 +1154,7 @@
           "full_name": "vllm-project/vllm",
           "html_url": "https://github.com/vllm-project/vllm",
           "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-          "stars": 99276,
+          "stars": 99777,
           "velocity_per_month": 2141,
           "language": "Python",
           "topics": [
@@ -1165,7 +1165,7 @@
             "deepseek-v3",
             "gpt"
           ],
-          "pushed_at": "2026-12-21T18:14:36Z",
+          "pushed_at": "2026-12-28T18:32:00Z",
           "created_at": "2023-02-09T11:23:20Z"
         },
         {
@@ -1173,8 +1173,8 @@
           "full_name": "KytyPS5/KytyPS5",
           "html_url": "https://github.com/KytyPS5/KytyPS5",
           "description": "PlayStation 5 translation layer for Windows, Linux and macOS",
-          "stars": 13155,
-          "velocity_per_month": 2052,
+          "stars": 13181,
+          "velocity_per_month": 1984,
           "language": "C++",
           "topics": [
             "cpp",
@@ -1191,9 +1191,9 @@
           "rank": 10,
           "full_name": "mw00/project-maya",
           "html_url": "https://github.com/mw00/project-maya",
-          "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
-          "stars": 4350,
-          "velocity_per_month": 1747,
+          "description": "Run 26B-748B open MoE models locally across VRAM, RAM & NVMe on NVIDIA, AMD & Intel Arc (from 8 GB VRAM). Browser dashboard, OpenAI/Anthropic APIs, Linux & Windows.",
+          "stars": 4565,
+          "velocity_per_month": 1677,
           "language": "C++",
           "topics": [
             "anthropic-api",
@@ -1203,7 +1203,7 @@
             "glm",
             "hy4-flash"
           ],
-          "pushed_at": "2026-12-21T03:23:09Z",
+          "pushed_at": "2026-12-28T09:20:47Z",
           "created_at": "2026-10-06T22:55:13Z"
         }
       ]
